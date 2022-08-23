@@ -2,6 +2,8 @@
 SPA用のAPIモックテスト対応フレームワーク。
 ## anko.js
 - fetchを使ったjson post callbackと asyncの両方を提供する。テスト的にはasyncのがwaitできてよいかな。
+- jsonをpostしてjsonを取得するのが基本形
+- getの場合はjsonオブジェクトをurlパラメータに変換する
 - その他機能
 
 itとutはかなり機能が似ているので一つのjsファイルにしてしまっても良いかもしれない。
