@@ -16,6 +16,7 @@ SPA用のAPIモックテスト対応フレームワーク。
  - github actionのreviewdogでerrorproneの内容をレビュー指摘として登録する。
  - github actionでリリースモジュールを用意して、本番環境から直接githubのリリースモジュールをダウンロード・デプロイする。
  - フロントエンドは高速フィードバッグ開発のため、Javascript + html + css(uikit)の構成で、ビルドを必要としない構成とする。
+ - エラー通知などのシステム通知はslack通知を使用する.
 
 ## anko.js
 - fetchを使ったjson post callbackと asyncの両方を提供する。テスト的にはasyncのがwaitできてよいかな。
